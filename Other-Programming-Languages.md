@@ -1,8 +1,10 @@
 # Haskell
 
 * [Learn You a Haskell for Great Good!][learn you a haskell]
+* [Functional Design Patterns][functional design patterns]
 
 [learn you a haskell]: http://learnyouahaskell.com/chapters
+[functional design patterns]: http://www.slideshare.net/ScottWlaschin/fp-patterns-buildstufflt
 
 # Python
 

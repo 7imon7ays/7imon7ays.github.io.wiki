@@ -6,8 +6,6 @@
 
 [Testing and Test Automation][testing]
 
-[Career Development][career development]
-
 [Computer Graphics][computer graphics]
 
 [Computer History][computer history]
@@ -17,8 +15,6 @@
 [HTML & CSS][html & css]
 
 [JavaScript][js]
-
-[Life at App Academy][life at appacademy]
 
 [Low Level Programming][low level]
 
@@ -36,16 +32,15 @@
 [architecture and networking]: architecture-and-networking
 [testing]: testing-and-test-automation
 [best practices]: best-practices
-[career development]: career-development
 [computer graphics]: computer-graphics
 [computer history]: computer-history
 [dev tools]: dev-tools
 [html & css]: html-&-css
 [js]: javascript
-[life at appacademy]: life-at-app-academy
 [low level]: low-level-programming
 [math]: math
 [mobile dev]: mobile-development
 [other languages]: other-programming-languages
 [ror]: ruby-on-rails
 [systems design]: systems-design
+
