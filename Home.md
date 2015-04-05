@@ -1,1 +1,4 @@
-Welcome to the 7imon7ays.github.io wiki!
+# Simon's Wiki
+
+Where I keep track of useful links on the Internet.
+
