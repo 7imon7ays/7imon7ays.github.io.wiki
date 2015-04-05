@@ -28,7 +28,7 @@
 
 [Systems Design][systems design]
 
-[welcome]: /appacademy/meta/wiki
+[welcome]: /7imon7ays/7imon7ays.github.io/wiki
 [architecture and networking]: architecture-and-networking
 [testing]: testing-and-test-automation
 [best practices]: best-practices
